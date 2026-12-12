@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36266904/README.md)
+[README.md](https://github.com/user-attachments/files/36266947/README.md)
 # Thea Hürkamp — GitHub Pages Portfolio
 
 A fully static portfolio website built with HTML, CSS and vanilla JavaScript. No build step, Node.js, server, or `package.json` required.
