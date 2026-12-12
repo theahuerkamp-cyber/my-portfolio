@@ -1,32 +1,34 @@
-[README.md](https://github.com/user-attachments/files/36267042/README.md)
-# Thea Hürkamp — GitHub Pages Portfolio
+[README.md](https://github.com/user-attachments/files/36268188/README.md)
+# Thea Hürkamp – Portfolio
 
-A responsive, multilingual static portfolio built with plain HTML, CSS and JavaScript. No build step, Node.js, package.json, server.js or backend required.
+Static website (HTML, CSS, JavaScript) in German, English and French. No build step, no dependencies.
 
-## Publish on GitHub Pages
-1. Create a GitHub repository (for example `thea-portfolio`).
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. GitHub will publish the site at `https://YOUR-USERNAME.github.io/thea-portfolio/`.
+## Preview locally
+- Double-click `index.html`, or
+- run `npm start` and open http://localhost:8080
 
-## Interactive features
-- Scroll progress indicator and reveal-on-scroll motion
-- Clickable process explorer
-- Interactive idea-to-launch growth funnel
-- FlowFlat product showcase view controls
-- Clickable SVG world map and location story panel
-- Play cards with click-to-open stories and drag-to-rearrange behavior
-- Responsive layout and reduced-motion accessibility support
+## Edit your content
+- All texts (EN / DE / FR) are in `script.js`, in the block `TRANSLATIONS` at the top.
+- Colors and fonts: `styles.css`, the `:root` block at the top.
+- Email address: `EMAIL` at the top of `script.js` and the `mailto:` link in `index.html`.
+- Optional app screenshot for the phone in the FlowFlat section: save it as `assets/flowflat-screenshot.png` (portrait, about 9:19). Without it, the phone shows the FlowFlat name and a house icon.
+- Your photo: `assets/thea.jpg`.
 
-## Add your own photos
-Place your images in `assets/` and use these suggested names:
-- `thea-portrait.jpg`
-- `flowflat-week.png`, `flowflat-home.png` (optional real app screenshots)
-- `hackathon.jpg`
-- `germany.jpg`, `riga.jpg`, `morocco.jpg`
+## Put it on GitHub
+1. On github.com click **+** (top right) > **New repository**, name it (e.g. `portfolio`), click **Create repository**.
+2. Click **uploading an existing file**, drag in ALL files and the `assets` folder, then **Commit changes**.
+3. Optional, free hosting: **Settings** > **Pages** > Source **Deploy from a branch** > Branch `main`, folder `/ (root)` > **Save**. After a minute the link appears on that page.
 
-The photo slots in the current HTML are intentional placeholders until the images are supplied. The world-map locations and stories work without photos.
+## Deploy to Google Cloud Run (without build)
+`--no-build` is a Preview feature of Cloud Run and uses `gcloud beta`. From this folder:
 
-## Languages
-The header includes EN / DE / FR. Text strings are managed in `script.js`.
+```
+gcloud beta run deploy portfolio \
+  --source . \
+  --region=europe-west1 \
+  --no-build \
+  --base-image=nodejs24 \
+  --allow-unauthenticated
+```
+
+`--allow-unauthenticated` makes the site public. Docs: https://docs.cloud.google.com/run/docs/deploying-source-code
