@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36268188/README.md)
+[README.md](https://github.com/user-attachments/files/36268242/README.md)
 # Thea Hürkamp – Portfolio
 
 Static website (HTML, CSS, JavaScript) in German, English and French. No build step, no dependencies.
