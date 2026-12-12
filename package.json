@@ -1,9 +1,13 @@
 {
-  "name": "thea-huerkamp-portfolio",
+  "name": "thea-portfolio",
   "version": "1.0.0",
+  "description": "Personal portfolio website of Thea Hürkamp",
   "private": true,
-  "description": "Thea Hürkamp — personal portfolio website",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
