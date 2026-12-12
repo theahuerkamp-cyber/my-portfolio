@@ -1,22 +1,32 @@
-[README.md](https://github.com/user-attachments/files/36266947/README.md)
+[README.md](https://github.com/user-attachments/files/36267042/README.md)
 # Thea Hürkamp — GitHub Pages Portfolio
 
-A fully static portfolio website built with HTML, CSS and vanilla JavaScript. No build step, Node.js, server, or `package.json` required.
+A responsive, multilingual static portfolio built with plain HTML, CSS and JavaScript. No build step, Node.js, package.json, server.js or backend required.
 
 ## Publish on GitHub Pages
 1. Create a GitHub repository (for example `thea-portfolio`).
-2. Upload the contents of this folder to the repository root — especially `index.html`, `styles.css`, `script.js`, `.nojekyll`, and `assets/`.
-3. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. GitHub will publish the site at `https://YOUR-USERNAME.github.io/thea-portfolio/`.
+2. Upload the contents of this folder to the repository root.
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+5. GitHub will publish the site at `https://YOUR-USERNAME.github.io/thea-portfolio/`.
 
-## Add your photos
-Place your images in `assets/` and use these filenames to fill the prepared photo slots:
-- `germany.jpg` — Germany / home base
-- `riga.jpg` — Erasmus / Riga
-- `morocco.jpg` — Agadir / Morocco
-- `hackathon.jpg` — GDG Riga Hackathon
+## Interactive features
+- Scroll progress indicator and reveal-on-scroll motion
+- Clickable process explorer
+- Interactive idea-to-launch growth funnel
+- FlowFlat product showcase view controls
+- Clickable SVG world map and location story panel
+- Play cards with click-to-open stories and drag-to-rearrange behavior
+- Responsive layout and reduced-motion accessibility support
 
-The FlowFlat project currently uses an illustrative app mockup built in HTML/CSS. Replace the mockup with your real app screenshots whenever you add them. A portrait can be added later as `assets/thea-portrait.jpg`.
+## Add your own photos
+Place your images in `assets/` and use these suggested names:
+- `thea-portrait.jpg`
+- `flowflat-week.png`, `flowflat-home.png` (optional real app screenshots)
+- `hackathon.jpg`
+- `germany.jpg`, `riga.jpg`, `morocco.jpg`
 
-## Edit contact and profile links
-Search in `index.html` for the email address and LinkedIn URL and replace them if needed. No phone number or home address is included.
+The photo slots in the current HTML are intentional placeholders until the images are supplied. The world-map locations and stories work without photos.
+
+## Languages
+The header includes EN / DE / FR. Text strings are managed in `script.js`.
